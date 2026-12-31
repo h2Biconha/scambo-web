@@ -1,0 +1,18 @@
+# Previews e arquivos locais de revisão
+abertura.png
+desktop.png
+mobile.png
+preview-desktop.png
+preview-mobile.png
+selos-lojas.png
+telas-revisao.png
+revisao.html
+DESIGN.md
+PRODUCT.md
+referencias.md
+assets/mao-azul-cima.png
+
+# Sistema e Vercel local
+.DS_Store
+Thumbs.db
+.vercel

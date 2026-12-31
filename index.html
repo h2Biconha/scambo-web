@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>ScambO | Coisa boa merece circular</title>
+  <link rel="icon" href="assets/simbolo-app.webp">
+  <link rel="preload" as="image" href="assets/pedalada.webp" fetchpriority="high">
+  <link rel="stylesheet" href="pagina.css">
+  <meta name="description" content="Troque, compre e venda produtos e serviços com pessoas da sua cidade. Conheça o ScambO.">
+  <script defer src="config.js"></script>
+  <script defer src="pagina.js"></script>
+</head>
+<body id="inicio">
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+  <symbol id="i-diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24"><path d="m16 3 4 4-4 4"/><path d="M20 7H4"/><path d="m8 21-4-4 4-4"/><path d="M4 17h16"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.2 2.3 2.3 4.8-5"/></symbol>
+  <symbol id="i-photo" viewBox="0 0 24 24"><path d="M14.5 4h-5L7.8 6.5H5a2.5 2.5 0 0 0-2.5 2.5v8.5A2.5 2.5 0 0 0 5 20h14a2.5 2.5 0 0 0 2.5-2.5V9A2.5 2.5 0 0 0 19 6.5h-2.8L14.5 4Z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2.5 4 5.8v5.5c0 5 3.6 8.8 8 10.2 4.4-1.4 8-5.2 8-10.2V5.8L12 2.5Z"/><path d="m8.8 12.1 2.2 2.2 4.4-4.6"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4.5m0 0c3-1.8 6 .8 9 0s5-1.2 5-1.2v10.2s-2 .8-5 1.2-6-1.8-9 0"/></symbol>
+  <symbol id="i-shop" viewBox="0 0 24 24"><path d="M6 8h12l1.2 11.5a1.5 1.5 0 0 1-1.5 1.5H6.3a1.5 1.5 0 0 1-1.5-1.5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></symbol>
+  <symbol id="i-tools" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.1-3.1a5.5 5.5 0 0 1-7.4 7.4l-6.8 6.8a2.1 2.1 0 0 1-3-3l6.8-6.8a5.5 5.5 0 0 1 7.4-7.4l-3.1 3.1Z"/></symbol>
+  <symbol id="i-cookie" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5Z"/><path d="M8.5 8.5h.01M16 15.5h.01M12 12h.01M11 17h.01M7 14h.01" stroke-width="2.4"/></symbol>
+</svg>
+<a href="#principal" class="skip">Ir para o conteúdo</a>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="#inicio" aria-label="ScambO, início"><img src="assets/simbolo-app.webp" alt="" width="50" height="50"><span>Scamb<b>O</b></span></a>
+    <nav id="menu" aria-label="Principal">
+      <a href="#app">Como funciona</a>
+      <a href="#seguranca">Segurança</a>
+      <a href="#faq">Dúvidas</a>
+    </nav>
+    <a class="button primary" href="#app" aria-describedby="hero-phase"><span data-cta>Conheça o ScambO</span></a>
+    <button id="toggle" aria-controls="menu" aria-expanded="false" aria-label="Menu de navegação"><span></span><span></span></button>
+  </div>
+</header>
+<main id="principal" tabindex="-1">
+  <section class="hero" aria-labelledby="headline">
+    <div class="stories" role="group" aria-label="Histórias ilustrativas do ScambO">
+      <figure class="ride">
+        <img src="assets/pedalada.webp" width="1923" height="818" fetchpriority="high" alt="Dois jovens trocam uma câmera por uma bicicleta amarela à beira-mar.">
+      </figure>
+      <figure class="cake" aria-hidden="true">
+        <img src="assets/encomenda.webp" width="1921" height="819" fetchpriority="low" alt="Confeiteira entrega um bolo de morangos à cliente.">
+      </figure>
+      <figure class="table" aria-hidden="true">
+        <img src="assets/mesa-de-cabeceira.webp" fetchpriority="low" width="1774" height="887" alt="Duas vizinhas conversam enquanto uma delas testa a gaveta de uma mesa de cabeceira de madeira.">
+      </figure>
+      <button type="button" id="photo-toggle" hidden><span></span></button>
+      <div class="story-bars" role="group" aria-label="Escolher foto" hidden>
+        <button type="button" data-story="0" aria-label="Foto 1" aria-current="true"></button>
+        <button type="button" data-story="1" aria-label="Foto 2"></button>
+        <button type="button" data-story="2" aria-label="Foto 3"></button>
+      </div>
+    </div>
+    <div class="intro">
+      <h1 id="headline">Coisa boa<br> merece <span>circular.</span></h1>
+      <p>Troque, compre e venda produtos e serviços com gente da sua cidade no app ScambO.</p>
+      <p class="phase-note" id="hero-phase" hidden></p>
+      <div class="hero-actions">
+        <a class="button lime" href="#app" aria-describedby="hero-phase"><span data-cta>Conheça o ScambO</span></a>
+        <a class="text-link" href="#app">Como funciona</a>
+      </div>
+    </div>
+  </section>
+    <dialog aria-labelledby="item-title">
+      <form method="dialog"><button type="submit" id="close-dialog" class="round" aria-label="Fechar detalhes"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></form>
+      <img src="assets/chat-menu.png" loading="lazy" alt="Menu com as opções Denunciar pessoa, Bloquear pessoa e Cancelar ScambO">
+      <div class="description">
+        <span>Conversa no ScambO</span>
+        <h3 id="item-title">Menu da conversa</h3>
+        <p>O menu de três pontos fica no canto superior direito da conversa. Ali você pode denunciar ou bloquear a pessoa.</p>
+      </div>
+    </dialog>
+  <section class="wrap possibilities space" aria-labelledby="possibilities-title">
+    <div class="possibilities-head">
+      <h2 id="possibilities-title">O que circula na sua cidade</h2>
+      <p>Trocas diretas, compra e venda e serviços locais — tudo perto de você, sem burocracia.</p>
+    </div>
+    <div class="possibility-list">
+      <article class="possibility-card">
+        <div class="possibility-media">
+          <img src="assets/violao.webp" loading="lazy" alt="Violão apoiado em ambiente iluminado" width="800" height="500">
+        </div>
+        <div class="possibility-body">
+          <h3>Troque o que você tem</h3>
+          <p>Tem um violão encostado? Ofereça numa troca pelo que está fazendo falta em casa.</p>
+        </div>
+      </article>
+      <article class="possibility-card">
+        <div class="possibility-media">
+          <img src="assets/vitrola.jpg" loading="lazy" alt="Vitrola com disco de vinil" width="800" height="500">
+        </div>
+        <div class="possibility-body">
+          <h3>Compre e venda produtos</h3>
+          <p>Anuncie o que ficou guardado ou encontre uma vitrola na sua cidade para voltar a ouvir seus discos.</p>
+        </div>
+      </article>
+      <article class="possibility-card">
+        <div class="possibility-media">
+          <img src="assets/aula-violao.jpg" loading="lazy" alt="Pessoa ensinando acordes de violão" width="800" height="500">
+        </div>
+        <div class="possibility-body">
+          <h3>Ofereça e contrate serviços</h3>
+          <p>Dê aulas de violão ou encontre alguém por perto para ajudar você a tocar a primeira música.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section id="app" class="space" tabindex="-1" aria-labelledby="app-title">
+    <div class="wrap guide">
+      <div class="instructions">
+        <h2 id="app-title">Veja o ScambO por dentro</h2>
+        <div class="steps" role="group" aria-label="Telas e ações do aplicativo">
+          <div>
+            <button aria-expanded="true" aria-disabled="true" aria-controls="texto-anunciar phone" data-view="anunciar"><svg class="icon" aria-hidden="true"><use href="#i-photo"/></svg><span>Crie um anúncio</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button>
+            <p id="texto-anunciar">Escolha entre produto e serviço. Use fotos e uma descrição para mostrar o estado da peça ou explicar o que o seu serviço inclui.</p>
+          </div>
+          <div>
+            <button aria-expanded="false" aria-controls="texto-busca phone" data-view="busca"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span>Busque na sua cidade</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button>
+            <p id="texto-busca" hidden>De uma bicicleta a uma aula de violão, veja os anúncios da sua cidade e abra os que chamarem sua atenção.</p>
+          </div>
+          <div>
+            <button aria-expanded="false" aria-controls="texto-bike1 phone" data-view="bike1"><svg class="icon" aria-hidden="true"><use href="#i-swap"/></svg><span>Proponha uma troca</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button>
+            <p id="texto-bike1" hidden>Abra um anúncio que aceite troca e diga o que você tem para oferecer. A outra pessoa pode aceitar ou recusar.</p>
+          </div>
+          <div>
+            <button aria-expanded="false" aria-controls="texto-chat phone" data-view="chat"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg><span>Converse pelo app</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button>
+            <p id="texto-chat" hidden>Quando a proposta de troca for aceita, use a conversa para tirar dúvidas e combinar onde e quando se encontrar.</p>
+          </div>
+          <div>
+            <button aria-expanded="false" aria-controls="texto-agreements phone" data-view="agreements"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Confirme a troca</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button>
+            <p id="texto-agreements" hidden>Na hora da troca, confira o que recebeu. Cada pessoa digita o código da outra no app e o acordo aparece como concluído quando as duas confirmam.</p>
+          </div>
+        </div>
+      </div>
+
+      <figure class="demo">
+        <div class="stage">
+          <div class="orbit" aria-hidden="true"></div>
+      <div id="phone" tabindex="0" role="region" aria-label="Tela do aplicativo. Role para ver todo o conteúdo.">
+        <img src="assets/anunciar.png" width="780" height="2154" alt="Cadastro de oferta com categoria, descrição, fotos e campo para dizer o que busca">
+        <img hidden src="assets/busca.png?v=3" width="780" height="1820" alt="Busca de produtos e serviços na sua cidade, com bicicleta e aula de violão">
+        <img hidden src="assets/bike1.png?v=3" width="780" height="1688" alt="Detalhe da bicicleta com descrição e opção de enviar proposta">
+        <img hidden src="assets/chat.png?v=2" width="780" height="1560" alt="Conversa sobre a bicicleta com mensagens para combinar a troca">
+        <img hidden src="assets/agreements.png" width="780" height="1688" alt="Meus acordos com uma proposta pendente e uma troca concluída">
+      </div>
+
+          <div class="pager">
+            <button type="button" id="prev" class="round" aria-label="Tela anterior"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
+            <button type="button" id="next" class="round" aria-label="Próxima tela"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+          </div>
+        </div>
+        <figcaption><strong role="status">1 de 5 · Crie um anúncio</strong></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="troca" class="wide exchange">
+    <div>
+      <h2>Uma câmera por uma luminária</h2>
+      <p>O que você tem pode ser o que alguém procura. Encontre uma oferta, envie sua proposta e combine a troca.</p>
+      <button id="swap" class="button primary"><span>Trocar</span></button>
+    </div>
+    <div class="playground">
+      <div class="pair">
+        <img loading="lazy" src="assets/camera-recorte.webp" alt="Câmera fotográfica" width="500" height="500">
+        <img loading="lazy" src="assets/luz-recorte.webp" alt="Luminária de mesa azul" width="500" height="500">
+      </div>
+      <p class="status" role="status">Você oferece a câmera e recebe a luminária.</p>
+    </div>
+  </section>
+  <section id="seguranca" tabindex="-1" class="wrap safety space">
+    <div>
+      <h2>Bom negócio começa com uma boa conversa.</h2>
+      <div class="tip">
+        <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><div><h3>Combine tudo pelo chat</h3>
+        <p>Tire dúvidas sobre o produto ou serviço e acerte os detalhes. Para a entrega, escolha um lugar público e confira tudo pessoalmente.</p></div>
+      </div>
+      <div class="tip">
+        <svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><div><h3>Aperto de Mão Digital</h3>
+        <p>Recebeu e conferiu? Cada pessoa informa o código da outra no app. Com as duas confirmações, a troca fica concluída.</p></div>
+      </div>
+      <div class="tip">
+        <svg class="icon" aria-hidden="true"><use href="#i-flag"/></svg><div><h3>Você decide com quem negociar</h3>
+        <p>Uma conversa incomodou? Você pode bloquear a pessoa ou denunciar o que aconteceu pelo próprio chat.</p></div>
+      </div>
+      <button class="text-link" id="show-menu" aria-haspopup="dialog">Como bloquear ou denunciar</button>
+    </div>
+    <figure><img src="assets/encontro.webp" loading="lazy" alt="Duas pessoas conferem uma câmera e uma luminária no momento da troca" width="1440" height="960"></figure>
+  </section>
+  <section id="aviso" tabindex="-1">
+    <div class="callout-card">
+      <div id="install">
+        <h2>Sua próxima troca <span>começa aqui.</span></h2>
+        <p id="availability">Anuncie o que está parado e descubra o que já circula na sua cidade.</p>
+        <div class="stores" role="group" aria-label="Baixar o ScambO">
+          <button type="button" id="android" data-store="android" data-modal="android" class="store-badge google"><img src="assets/google-play-badge.png" alt="Disponível no Google Play" width="646" height="250"></button>
+          <button type="button" id="ios" data-store="ios" data-modal="ios" class="store-badge"><img src="assets/app-store-badge.svg" alt="Baixar na App Store" width="120" height="40"></button>
+        </div>
+      </div>
+      <img class="callout-hand-left" src="assets/mao-verde-esquerda.png" loading="lazy" alt="" width="1039" height="787" aria-hidden="true">
+      <div class="callout-visual" aria-hidden="true">
+        <img class="callout-hand" src="assets/mao-verde-esticada.png" loading="lazy" alt="" width="986" height="454">
+      </div>
+    </div>
+  </section>
+  <section id="faq" tabindex="-1" class="space">
+    <div class="wrap questions">
+      <div class="faq-intro">
+        <h2>Dúvidas frequentes</h2>
+        <p>Tudo o que você precisa saber para anunciar, negociar e trocar com praticidade na sua cidade.</p>
+      </div>
+      <div class="faq-list">
+        <details open><summary>O que posso anunciar no ScambO?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Você pode anunciar produtos novos ou usados para troca ou venda, além de oferecer serviços. Se você dá aulas ou faz reparos, por exemplo, basta detalhar o que oferece, a duração e a região de atendimento.</p></details>
+        <details><summary>Como funciona para escolher um produto ou serviço?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Explore os anúncios perto de você, veja as fotos reais e leia a descrição com atenção. Você pode tirar dúvidas direto pelo chat antes de enviar sua proposta e combinar a entrega.</p></details>
+        <details><summary>Preciso já saber o que quero receber em troca?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Não precisa. Você pode deixar o campo “O que você busca em troca?” em aberto e avaliar as propostas que chegarem até encontrar algo que faça sentido para você.</p></details>
+        <details><summary>Onde acompanho minhas negociações e trocas?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Tudo fica organizado na aba “Meus acordos” dentro do app. Por lá, você acompanha propostas enviadas, negociações em andamento e o histórico de trocas concluídas.</p></details>
+        <details><summary>Como faço para começar a usar o ScambO?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p id="access">Baixe o app no celular, crie sua conta em poucos minutos e comece a explorar ofertas, anunciar itens parados e oferecer serviços na sua cidade.</p><a class="how" href="#app" id="access-link" data-cta>Conheça o ScambO</a></details>
+      </div>
+    </div>
+  </section>
+</main>
+<footer id="suporte" tabindex="-1">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="#inicio" aria-label="ScambO, início"><img src="assets/simbolo-app.webp" alt="" width="50" height="50"><span>Scamb<b>O</b></span></a>
+        <p>Coisa boa merece circular. Troque, compre e ofereça serviços com pessoas da sua cidade.</p>
+        <div class="socials" role="group" aria-label="Redes sociais">
+          <button type="button" data-social="instagram" data-modal="instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></button>
+          <button type="button" data-social="tiktok" data-modal="tiktok" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M16.6 2c.3 2.7 1.8 4.3 4.4 4.5v3.4a9 9 0 0 1-4.4-1.3v7.1a6.2 6.2 0 1 1-5.4-6.1v3.5a2.8 2.8 0 1 0 2 2.6V2z"/></svg></button>
+          <button type="button" data-social="twitter" data-modal="twitter" aria-label="Twitter"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M23.95 4.57a10 10 0 0 1-2.82.78 4.93 4.93 0 0 0 2.16-2.72 9.9 9.9 0 0 1-3.13 1.2 4.92 4.92 0 0 0-8.38 4.48A13.98 13.98 0 0 1 1.64 3.16a4.92 4.92 0 0 0 1.52 6.57 4.9 4.9 0 0 1-2.23-.62v.06a4.92 4.92 0 0 0 3.95 4.82 4.93 4.93 0 0 1-2.22.08 4.93 4.93 0 0 0 4.6 3.42A9.87 9.87 0 0 1 0 19.53a13.95 13.95 0 0 0 7.55 2.21c9.06 0 14.01-7.5 14.01-14.01l-.02-.64a10 10 0 0 0 2.46-2.55z"/></svg></button>
+          <button type="button" data-social="linkedin" data-modal="linkedin" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6.94 8.5H3.56V19.5h3.38V8.5ZM5.25 3A1.96 1.96 0 1 0 5.3 6.92 1.96 1.96 0 0 0 5.25 3Zm15.19 9.88c0-3.36-1.8-4.92-4.2-4.92-1.94 0-2.81 1.07-3.3 1.82V8.5H9.56c.04.95 0 11 0 11h3.38v-6.14c0-.33.02-.66.12-.9.26-.66.86-1.34 1.86-1.34 1.32 0 1.84 1 1.84 2.47V19.5h3.38v-6.62Z"/></svg></button>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h3>Navegação</h3>
+        <a href="#app">Como funciona</a>
+        <a href="#seguranca">Segurança</a>
+        <a href="#faq">Dúvidas frequentes</a>
+        <a id="support-email" hidden></a>
+        <a id="support-phone" hidden></a>
+        <span id="contact" hidden></span>
+      </div>
+      <div class="footer-links">
+        <h3>Informações legais</h3>
+        <button type="button" id="terms" class="footer-btn" data-modal="terms">Termos de uso</button>
+        <button type="button" id="privacy" class="footer-btn" data-modal="privacy">Política de privacidade</button>
+        <button type="button" id="cookies-btn" class="footer-btn" data-modal="cookies">Aviso de cookies</button>
+      </div>
+      <div class="footer-app">
+        <h3>Baixe o app</h3>
+        <p>Disponível para Android e iOS.</p>
+        <div class="stores footer-stores" role="group" aria-label="Baixar o ScambO">
+          <button type="button" data-store="android" data-modal="android" class="store-badge google"><img src="assets/google-play-badge.png" alt="Disponível no Google Play" width="646" height="250"></button>
+          <button type="button" data-store="ios" data-modal="ios" class="store-badge"><img src="assets/app-store-badge.svg" alt="Baixar na App Store" width="120" height="40"></button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-base">
+      <div class="footer-company">
+        <p id="company-name" hidden></p>
+        <p id="company-cnpj" hidden></p>
+        <small>© 2026 ScambO. Todos os direitos reservados.</small>
+        <p id="offer-disclaimer" class="footer-disclaimer" hidden></p>
+      </div>
+      <span class="back-top">ScambO - By Flertz Co.</span>
+    </div>
+  </div>
+</footer>
+<dialog id="info-dialog" aria-labelledby="info-dialog-title">
+  <div class="info-dialog-box">
+    <div class="info-dialog-head">
+      <h3 id="info-dialog-title"></h3>
+      <button type="button" class="round" id="info-dialog-close" aria-label="Fechar"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <p id="info-dialog-text"></p>
+    <div class="info-dialog-actions">
+      <button type="button" class="button primary" id="info-dialog-ok">Entendi</button>
+    </div>
+  </div>
+</dialog>
+<div id="cookie-backdrop" class="cookie-backdrop" hidden></div>
+<aside id="cookie-bubble" class="cookie-bubble" role="dialog" aria-modal="true" aria-labelledby="cookie-title" hidden>
+  <div class="cookie-inner">
+    <div class="cookie-copy">
+      <span class="cookie-badge" aria-hidden="true">
+        <svg class="icon"><use href="#i-cookie"/></svg>
+      </span>
+      <div class="cookie-text">
+        <h2 id="cookie-title">Cookies e privacidade</h2>
+        <p>Usamos cookies e tecnologias de rastreamento para analisar acessos, melhorar sua experiência e medir campanhas. Você pode aceitar ou recusar.</p>
+      </div>
+    </div>
+    <div class="cookie-actions">
+      <button type="button" class="button cookie-reject" id="cookie-reject">Recusar</button>
+      <button type="button" class="button primary" id="cookie-accept">Aceitar</button>
+    </div>
+  </div>
+</aside>
+</body>
+</html>
